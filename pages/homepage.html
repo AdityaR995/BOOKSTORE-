@@ -1,11 +1,120 @@
+<!DOCTYPE html>
 <html>
+<head>
+    <title>Book Store Home</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            margin: 0;
+            padding: 30px;
+            font-family: Arial, sans-serif;
+            background-color: #fbf5e9;
+            color: #414b58;
+        }
+        .container {
+            max-width: 850px;
+            margin: 20px auto;
+            padding: 35px;
+            background-color: white;
+            border: 1px solid #e7ddca;
+            border-top: 4px solid #35b3a5;
+            text-align: center;
+        }
+        h1 {
+            color: #19365a;
+            font-family: Georgia, serif;
+            font-size: 30px;
+            margin-bottom: 15px;
+        }
+        .line {
+            width: 60px;
+            height: 3px;
+            background-color: #35b3a5;
+            margin: 20px auto;
+        }
+        .intro {
+            font-size: 15px;
+            line-height: 1.9;
+            color: #5b6572;
+        }
+        h2 {
+            color: #19365a;
+            font-size: 20px;
+            margin-top: 30px;
+        }
+        .branches {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 12px;
+            margin-top: 20px;
+        }
+        .branch {
+            padding: 15px 25px;
+            background-color: #edf3f8;
+            border-bottom: 3px solid #35b3a5;
+            color: #294766;
+            font-weight: bold;
+        }
+        .buttons {
+            margin-top: 30px;
+        }
+        .buttons a {
+            display: inline-block;
+            padding: 12px 22px;
+            margin: 7px;
+            background-color: #19365a;
+            color: white;
+            text-decoration: none;
+            border-radius: 3px;
+            font-size: 14px;
+        }
+        .buttons a:hover {
+            background-color: #35b3a5;
+        }
+        .footer {
+            margin-top: 35px;
+            padding-top: 15px;
+            border-top: 1px solid #e7ddca;
+            color: #708197;
+            font-size: 12px;
+        }
+    </style>
+</head>
 <body>
-<center>
-<h2>ONLINE BOOK STORE</h2>
-<h3>HOME PAGE</h3>
-<p>
-Welcome to Online Book Store.
-</p>
-</center>
+    <div class="container">
+        <h1>Welcome to Our Online Book Store</h1>
+        <div class="line"></div>
+        <p class="intro">
+            Welcome to ABC Online Book Store!
+
+            We provide a collection of academic and educational
+            books for students from different engineering branches.
+            Our aim is to make it easier for students to find
+            useful books and learning resources in one place.
+        </p>
+        <h2>Explore Our Engineering Branches</h2>
+        <div class="branches">
+            <div class="branch">CSE</div>
+            <div class="branch">ECE</div>
+            <div class="branch">EEE</div>
+            <div class="branch">Civil</div>
+        </div>
+        <h2>Start Exploring</h2>
+        <p class="intro">
+            Browse our book catalogue, create an account,
+            and explore the available books.
+        </p>
+        <div class="buttons">
+            <a href="catalogue.html" target="f3">View Catalogue</a>
+            <a href="registeration.html" target="f3">Register Now</a>
+        </div>
+        <div class="footer">
+            Copyright &copy; 2026 ABC Online Book Store.
+            All Rights Reserved.
+        </div>
+    </div>
 </body>
 </html>
